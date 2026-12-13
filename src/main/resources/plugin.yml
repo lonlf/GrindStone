@@ -1,0 +1,7 @@
+name: GrindStone
+version: '1.0'
+main: com.lonleaf.grindStone.GrindStone
+api-version: '1.18'
+authors: [ lonleaf ]
+description: A simple plugin that repairs items` durability on Minecraft Spigot servers.
+website: https://github.com/lonlf
